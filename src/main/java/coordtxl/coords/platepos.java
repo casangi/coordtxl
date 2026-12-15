@@ -49,6 +49,12 @@
 
 */
 
+/*
+ * Modified for coordtxl by Associated Universities, Inc. (NRAO):
+ * 2023: package renamed from jsky.coords to coordtxl.coords;
+ *       java.awt.geom.Point2D replaced by coordtxl.geom.Point2D.
+ * See NOTICE.md and PROVENANCE.md.
+ */
 package coordtxl.coords;
 
 import coordtxl.geom.Point2D;

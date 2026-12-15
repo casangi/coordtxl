@@ -8,6 +8,12 @@
  * Allan Brighton  1999/05/19  Created, based on C++ version
  */
 
+/*
+ * Modified for coordtxl by Associated Universities, Inc. (NRAO):
+ * 2023: package renamed from jsky.coords to coordtxl.coords; test
+ *       main() removed.
+ * See NOTICE.md and PROVENANCE.md.
+ */
 package coordtxl.coords;
 
 import java.io.Serializable;

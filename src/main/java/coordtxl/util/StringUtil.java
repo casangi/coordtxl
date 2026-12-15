@@ -8,6 +8,11 @@
  * Allan Brighton  1999/07/02  Created
  */
 
+/*
+ * Modified for coordtxl by Associated Universities, Inc. (NRAO):
+ * 2023: package renamed from jsky.util to coordtxl.util.
+ * See NOTICE.md and PROVENANCE.md.
+ */
 package coordtxl.util;
 
 /**

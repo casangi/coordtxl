@@ -6,13 +6,14 @@ This file records where each `coordtxl` source file came from, and the copyright
 
 ## How the JSky sources were brought in
 
-The JSky 3.0 files were copied into this repository in its first commit (June 2023); nothing is fetched at build time. In every JSky-derived file, the header comment above the `package` statement is identical to JSky 3.0's. The changes NRAO made are:
+The JSky 3.0 files were copied into this repository in its first commit (June 2023); nothing is fetched at build time. In every JSky-derived file, JSky 3.0's original header comment is kept unchanged. Below it, just above the `package` statement, a "Modified for coordtxl by Associated Universities, Inc. (NRAO)" comment states what was changed in that file and when. The changes NRAO made are:
 
 - package renamed `jsky.*` → `coordtxl.*`;
 - `java.awt.geom.Point2D` replaced by `coordtxl.geom.Point2D`;
 - Swing and AWT dependencies removed;
 - changes in `DMS`, `HMS`, `WorldCoords`, `ImageCoords`, `WCSTransform`, `wcscon`, `platepos`, `worldpos`, `slasubs`, `CoordinateConverter` and `WorldCoordinateConverter` mostly to adapt them for translation to TypeScript by JSweet;
-- "Portions of this file Copyright (C) 2023 Associated Universities, Inc." added to `DMS` and `HMS`.
+- "Portions of this file Copyright (C) 2023 Associated Universities, Inc." added to `DMS` and `HMS`;
+- in 2026, `WCSTransform` changed to read the projection code in `CTYPE` after the run of `-` that follows the axis name, so that headers such as `RA---SIN` are recognized.
 
 ## Files from JSky 3.0
 
@@ -72,9 +73,9 @@ The SLALIB routines in `slasubs.java` are `slaDcs2c`, `slaDmxv`, `slaDcc2s`, `sl
 |---|---|
 | `main/java/coordtxl/coords/MapKeywordProvider.java` | Copyright (C) 2023 AUI; GNU Library General Public License, version 2 or later |
 | `main/java/coordtxl/geom/Point2D.java` | Copyright (C) 2023 AUI; GNU Library General Public License, version 2 or later |
-| `main/java/coordtxl/fits/Header.java` | none |
-| `main/typescript/coordtxl/coordtxl.ts` | none (TypeScript entry point: exports `Point2D`, `MapKeywordProvider`, `WCSTransform`, `WorldCoords`) |
-| `nomtam/java/coordtxl/coords/NomTamWCSTransform.java` | none (optional adapter for nom-tam-fits; built into the separate `coordtxl-nomtam` jar) |
+| `main/java/coordtxl/fits/Header.java` | Copyright (C) 2023 AUI; GNU Library General Public License, version 2 or later |
+| `main/typescript/coordtxl/coordtxl.ts` | Copyright (C) 2023 AUI; GNU Library General Public License, version 2 or later (TypeScript entry point: exports `Point2D`, `MapKeywordProvider`, `WCSTransform`, `WorldCoords`) |
+| `nomtam/java/coordtxl/coords/NomTamWCSTransform.java` | Copyright (C) 2023 AUI; GNU Library General Public License, version 2 or later (optional adapter for nom-tam-fits; built into the separate `coordtxl-nomtam` jar) |
 | `test/**` | none (tests and test data; not part of the built library) |
 
 ## What the JavaScript package contains

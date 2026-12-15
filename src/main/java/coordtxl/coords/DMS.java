@@ -2,6 +2,13 @@
  * $Id: DMS.java,v 1.4 2009/04/21 13:31:17 abrighto Exp $
  */
 
+/*
+ * Modified for coordtxl by Associated Universities, Inc. (NRAO):
+ * 2023: package renamed from jsky.coords to coordtxl.coords; number
+ *       formatting and parsing rewritten without java.text.NumberFormat and
+ *       java.util.StringTokenizer so that JSweet can translate them.
+ * See NOTICE.md and PROVENANCE.md.
+ */
 package coordtxl.coords;
 
 import coordtxl.util.StringUtil;

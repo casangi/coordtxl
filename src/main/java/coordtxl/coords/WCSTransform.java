@@ -39,6 +39,17 @@
 //
 //=== End File Prolog =========================================================
 
+/*
+ * Modified for coordtxl by Associated Universities, Inc. (NRAO):
+ * 2023: package renamed from jsky.coords to coordtxl.coords;
+ *       java.awt.geom.Point2D replaced by coordtxl.geom.Point2D;
+ *       nom.tam.fits dependency removed; other changes for JSweet
+ *       translation and for coordtxl's use.
+ * 2026: projection code in CTYPE now read after the run of '-' that
+ *       follows the axis name, so that headers such as "RA---SIN" are
+ *       recognized.
+ * See NOTICE.md and PROVENANCE.md.
+ */
 package coordtxl.coords;
 
 import coordtxl.geom.Point2D;

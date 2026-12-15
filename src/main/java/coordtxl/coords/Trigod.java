@@ -8,6 +8,11 @@
  * Allan Brighton  1999/05/10  port of trigo.c, Francois Ochsenbein [ESO-IPG]
  */
 
+/*
+ * Modified for coordtxl by Associated Universities, Inc. (NRAO):
+ * 2023: package renamed from jsky.coords to coordtxl.coords.
+ * See NOTICE.md and PROVENANCE.md.
+ */
 package coordtxl.coords;
 
 /**

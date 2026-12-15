@@ -8,6 +8,13 @@
  * Allan Brighton  1999/05/03  Created, based on C++ version
  */
 
+/*
+ * Modified for coordtxl by Associated Universities, Inc. (NRAO):
+ * 2023: package renamed from jsky.coords to coordtxl.coords;
+ *       java.awt.geom.Point2D replaced by coordtxl.geom.Point2D; test main()
+ *       removed.
+ * See NOTICE.md and PROVENANCE.md.
+ */
 package coordtxl.coords;
 
 import coordtxl.geom.Point2D;
